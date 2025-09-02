@@ -1,0 +1,19 @@
+# ===== INPUT FORECAST_PREPARATION
+forecast_request: "/Volumes/testa/Forecast/Requests/Forecast_HT.xlsx"
+check_file: "/Volumes/testa/Forecast/to_order/Check_forecast.xlsx"
+
+# ===== CONFIGURAZIONE FILE EXCEL =====
+input_file: "/Volumes/testa/Forecast/Inventory/Testa_Lab_Inventory.xlsx" #filtered template from quartzy
+sheet_name: 1      # 0 = primo foglio, oppure "Foglio1"
+header_row: 0
+rows_to_skip: 0
+usecols: "A:R" 
+
+# ===== CONFIGURAZIONE OUTPUT =====
+output_folder: "/Volumes/testa/Forecast/Output_folder" #pipeline and enviroment should be in this folder
+
+
+# ===== CONFIGURAZIONE VERSIONE STAMPABILE =====
+printable_columns: ["Item Name *", "Vendor", "Catalog #", "Location", "Sub-location", "Amount in Stock", "Amount in Stock Units", "Unit Size"]# ===== FILE DI INPUT =====
+
+
